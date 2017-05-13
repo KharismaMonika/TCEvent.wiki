@@ -29,7 +29,7 @@ TCEvent adalah aplikasi berbasis web yang berfungsi sebagai pengganti pengurusan
 3. Mahasiswa/TU mengisi form
 4. Sistem menambahkan data sesuai dengan input yang dimasukkan ke database
    A1. Data yang dimasukkan tidak valid
-5. Selesai
+
 * Alur kejadian Alternatif:
 A.1 Data yang dimasukkan tidak valid
 A.1.1 Sistem menampilkan pesan peringatan bahwa data yang dimasukkan tidak valid
@@ -48,7 +48,7 @@ A.1.3 Sistem kembali ke alur nomor 2
 * Alur Kejadian Normal:
 1. Mahasiswa/TU masuk halaman lihat status pengajuan acara
 2. Sistem menampilkan tabel status pengajuan acara
-3. Selesai
+
 
 # Fungsi 3: Melihat Publikasi acara
 ## Skenario : Melihat publikasi acara
@@ -62,7 +62,7 @@ A.1.3 Sistem kembali ke alur nomor 2
 * Alur Kejadian Normal:
 1. Mahasiswa/TU masuk halaman home
 2. Sistem menampilkan publikasi acara yang telah disetujui
-3. Selesai
+
 
 # Fungsi 4: Menanggapi Publikasi acara
 ## Skenario : Menanggapi Publikasi acara
@@ -78,7 +78,7 @@ A.1.3 Sistem kembali ke alur nomor 2
 2. Sistem menampilkan tabel berisi informasi lengkap mengenai acara yang diajukan beserta proposal
 3. Sekjur/kajur memilih menu (ditolak/direvisi/disetujui)
 4. Sistem menyimpan menu yang dipilih ke database
-5. Selesai
+
 # Fungsi 5: Melihat acara disetujui
 ## Skenario : Melihat acara disetujui
 * Kode Use Case : UC 5
@@ -91,7 +91,7 @@ A.1.3 Sistem kembali ke alur nomor 2
 * Alur Kejadian Normal:
 1. Sekjur/Kajur masuk halaman list acara disetujui 
 2. Sistem menampilkan tabel berisi daftar acara yang telah disetujui
-5. Selesai
+
 
 # Fungsi 6: Melihat log revisi acara
 ## Skenario : Melihat log revisi acara
@@ -105,5 +105,4 @@ A.1.3 Sistem kembali ke alur nomor 2
 * Alur Kejadian Normal:
 1. Sekjur/Kajur masuk halaman list acara revisi acar
 2. Sistem menampilkan tabel berisi daftar acara yang direvisi 
-5. Selesai
  
