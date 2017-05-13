@@ -15,3 +15,4 @@ TCEvent adalah aplikasi berbasis web yang berfungsi sebagai pengganti pengurusan
 
 ## Use Case Spesifikasi
 ### Spesifikasi Mengajukan Acara
+![](https://github.com/KharismaMonika/TCEvent/blob/ed6875add4a41168645c125cdbbf25f0ce2ad5a1/Prototype%20Versi%202/UC001_Mengajukan%20Acara.JPG)
